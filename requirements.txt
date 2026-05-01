@@ -1,0 +1,12 @@
+langchain-community
+langchain-google-genai
+langchain-core
+faiss-cpu
+sentence-transformers
+python-dotenv
+gunicorn
+flask
+flask_cors
+requests
+beautifulsoup4
+fastembed
